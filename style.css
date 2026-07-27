@@ -1,0 +1,66 @@
+/* Configurações Gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #2ecc71; /* Verde futebol */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Container dos Posts */
+.blog-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Estilo de cada Post */
+.post {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post h2 {
+    margin-top: 0;
+    color: #27ae60;
+}
+
+/* Botões de Curtir e Favoritar */
+.botoes {
+    margin-top: 15px;
+}
+
+button {
+    background-color: #eee;
+    border: none;
+    padding: 8px 12px;
+    margin-right: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    filter: brightness(0.9);
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    color: #777;
+}
+

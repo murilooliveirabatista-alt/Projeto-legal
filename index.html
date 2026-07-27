@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Fundamentos do Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Fundamentos do Futebol</h1>
+        <p>Por: <strong>Murilo</strong></p>
+    </header>
+
+    <main class="blog-container">
+        
+        <!-- Post 1 -->
+        <article class="post">
+            <h2>1. O Passe</h2>
+            <p>O passe é o ato de enviar a bola para um companheiro de equipe. É a base de qualquer jogada coletiva e essencial para manter a posse de bola.</p>
+            <div class="botoes">
+                <button onclick="curtir(this)">❤️ Curtir (<span class="contagem">0</span>)</button>
+                <button onclick="favoritar(this)">⭐ Favoritar</button>
+            </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post">
+            <h2>2. O Controle de Bola</h2>
+            <p>Dominar e amortecer a bola da forma correta permite que o jogador prepare a próxima ação rapidamente, seja um passe, drible ou chute.</p>
+            <div class="botoes">
+                <button onclick="curtir(this)">❤️ Curtir (<span class="contagem">0</span>)</button>
+                <button onclick="favoritar(this)">⭐ Favoritar</button>
+            </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="post">
+            <h2>3. O Chute</h2>
+            <p>O chute é a técnica para enviar a bola em direção ao gol. Pode ser feito com o peito do pé para força, ou com a chapa para maior precisão.</p>
+            <div class="botoes">
+                <button onclick="curtir(this)">❤️ Curtir (<span class="contagem">0</span>)</button>
+                <button onclick="favoritar(this)">⭐ Favoritar</button>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Blog do Murilo. Feito de forma simples.</p>
+    </footer>
+
+    <!-- Script Simples de Curtir e Favoritar -->
+    <script>
+        function curtir(botao) {
+            let contador = botao.querySelector('.contagem');
+            let numero = parseInt(contador.innerText);
+            contador.innerText = numero + 1;
+            botao.style.background = "#e74c3c";
+            botao.style.color = "white";
+        }
+
+        function favoritar(botao) {
+            if (botao.innerText === "⭐ Favoritar") {
+                botao.innerText = "⭐ Favoritado!";
+                botao.style.background = "#f1c40f";
+                botao.style.color = "black";
+            } else {
+                botao.innerText = "⭐ Favoritar";
+                botao.style.background = "#eee";
+                botao.style.color = "black";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
